@@ -1,0 +1,66 @@
+server:
+  port: 3001
+  error:
+    include-message: always
+    include-stacktrace: never
+  tomcat:
+    max-http-form-post-size: 50MB
+spring:
+  main:
+    allow-circular-references: true
+  data:
+    web:
+      pageable:
+        default-page-size: 10
+  datasource:
+    driverClassName: "org.postgresql.Driver"
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    show-sql: false
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: "org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy"
+    properties:
+      hibernate:
+        dialect: "ir.fava.enterprisedigitalworkplace.config.DbmsPostgreDialect"
+        enable_lazy_load_no_trans: true
+        connection:
+          characterEncoding: utf-8
+          CharSet: utf-8
+          useUnicode: true
+        integration:
+          envers:
+            enabled: false
+  profiles:
+    include: actions
+springdoc:
+  swagger-ui:
+    path: api-doc
+    enabled: true
+  api-docs:
+    enabled: true
+  cache:
+    disabled: true
+security:
+  allowed-origins: "http://localhost:3001,http://localhost:3002"
+  upload-file:
+    valid-extension: doc,docx,jpg,jpeg,png,xls,xlsx,pdf,ppt,pptx,gif,gz,mp3,mpeg,rar,zip,mp4
+  rate-limits:
+    enabled: true
+    capacity: 2000
+    time: 1
+    unit: minutes
+  exception:
+    db-appender-enabled: true
+    file-appender-enabled: true
+ws:
+  sso-service-url: ${SSO_SERVICE_URL}
+  sso-jwt-enabled: false
+  login-path: "/api/service/authenticate"
+  refresh-token-path: "/api/service/refresh-token"
+  get-user-path: "/api/service/GetUser"
+  check-token-validity-path: "/api/service/Validate-JwtToken"

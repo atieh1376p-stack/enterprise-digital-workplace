@@ -1,0 +1,39 @@
+actions:
+  app:
+    title: "سامانه"
+    items:
+      product-engineering:
+        title: "مهندسی محصول"
+        items:
+          register-product-request:
+            title: "درخواست ثبت/اصلاح BOM"
+          register-bom-process:
+            title: "ثبت و بازنگری BOM و فرآیند"
+          confirm-bom-process:
+            title: "تایید درخواست BOM و فرآیند"
+          approve-bom-process:
+            title: "تصویب درخواست BOM و فرآیند"
+          goods-management:
+            title: "مدیریت کالا ها"
+      production-planning:
+        title: "برنامه ریزی تولید"
+      production-control:
+        title: "کنترل تولید"
+      identity-tracking:
+        title: "شناسایی و ردیابی"
+      setting:
+        title: "تنظیمات"
+        items:
+          base-info-management:
+            title: "مدیریت متغیرهای پایه"
+          form-setting:
+            title: "تنظیمات فرم ها"
+      security:
+        title: "امنیت"
+        items:
+          organ-management:
+            title: "مدیریت درخت سازمانی"
+          role-management:
+            title: "مدیریت نقش ها"
+          user-management:
+            title: "مدیریت کاربران"

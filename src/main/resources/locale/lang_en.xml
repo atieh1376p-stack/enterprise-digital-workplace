@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="priority.LOW">پایین</entry>
+    <entry key="cartable.status.DRAFT">ثبت درخواست</entry>
+    <entry key="cartable.status.OPEN">پیش نویس</entry>
+    <entry key="cartable.status.PENDING">در انتظار تایید</entry>
+    <entry key="cartable.status.CONFIRMED">تایید شده</entry>
+    <entry key="cartable.status.APPROVED">تصویب شده</entry>
+    <entry key="cartable.status.NOT_CONFIRMED">تایید نشده</entry>
+    <entry key="cartable.status.NEED_TO_REVISE">نیاز به بازنگری</entry>
+    <entry key="cartable.status.CLOSE">بسته</entry>
+    <entry key="product.request.type.BOM">BOM</entry>
+    <entry key="product.request.type.PROCESS">فرآیند</entry>
+    <entry key="product.request.action.type.NEW">نسخه جدید</entry>
+    <entry key="product.request.action.type.EDIT">بانگری</entry>
+    <entry key="product.request.action.type.ACTIVATION">فعال سازی</entry>
+    <entry key="product.request.action.type.DEACTIVATION">غیر فعال سازی</entry>
+    <entry key="product.process.activity.type.PRODUCTION">تولیدی</entry>
+    <entry key="product.process.activity.type.CONTROL">کنترلی</entry>
+    <entry key="product.process.activity.type.PRODUCTION_CONTROL">کنترل تولیدی</entry>
+    <entry key="product.process.activity.type.TRANSMISSION">نقل و انتقال</entry>
+    <entry key="product.process.activity.type.DELAY">تاخیر</entry>
+    <entry key="product.process.activity.type.SAVER">ذخیره ساز</entry>
+    <entry key="product.process.activity.control.parameterType.QUANTITATIVE">کمی</entry>
+    <entry key="product.process.activity.control.parameterType.QUALITATIVE">کیفی</entry>
+    <entry key="cartable.activity.log.type.REGISTER">ثبت درخواست</entry>
+    <entry key="cartable.activity.log.type.REFER">ارسال جهت تایید</entry>
+    <entry key="cartable.activity.log.type.APPROVER_REVIEW">بررسی تایید کنندگان</entry>
+    <entry key="cartable.activity.log.type.CONFIRMED">تایید</entry>
+    <entry key="cartable.activity.log.type.NEED_TO_REVISE">بازنگری</entry>
+    <entry key="cartable.activity.log.type.NOT_CONFIRMED">عدم تایید</entry>
+    <entry key="cartable.activity.log.type.APPROVED">تصویب</entry>
+</properties>
