@@ -3,8 +3,8 @@ package ir.fava.enterprisedigitalworkplace.security.xss.http.wrappers;
 
 import ir.fava.enterprisedigitalworkplace.security.xss.service.RansackXss;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletRequestWrapper;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequestWrapper;
 
 
 public class CaptureRequestWrapper extends HttpServletRequestWrapper {

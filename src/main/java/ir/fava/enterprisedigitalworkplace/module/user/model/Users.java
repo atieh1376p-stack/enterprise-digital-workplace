@@ -6,7 +6,7 @@ import lombok.Data;
 import lombok.experimental.Accessors;
 import org.hibernate.envers.Audited;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
@@ -93,4 +93,10 @@ public class Users extends AuditInfo {
         else if (getPosts() != null && !getPosts().stream().filter(organization -> organization.getId().equals(currentPost.getId())).findAny().isPresent()) currentPost = null;
         return currentPost;
     }
+
+    @Column(name = "Ad_Object_Guid", length = 36)
+    private String adObjectGuid;
+
+    @Column(name = "Ad_Domain", length = 150)
+    private String adDomain;
 }

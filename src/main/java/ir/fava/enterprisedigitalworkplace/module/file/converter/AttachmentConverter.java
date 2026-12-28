@@ -3,8 +3,8 @@ package ir.fava.enterprisedigitalworkplace.module.file.converter;
 import ir.fava.enterprisedigitalworkplace.module.file.dto.Attachment;
 import ir.fava.enterprisedigitalworkplace.util.JSONUtil;
 
-import javax.persistence.AttributeConverter;
-import javax.persistence.Converter;
+import jakarta.persistence.AttributeConverter;
+import jakarta.persistence.Converter;
 
 @Converter(autoApply = true)
 public class AttachmentConverter implements AttributeConverter<Attachment, String> {

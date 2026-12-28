@@ -2,7 +2,7 @@ package ir.fava.enterprisedigitalworkplace.util;
 
 import org.springframework.util.StringUtils;
 
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 import java.net.MalformedURLException;
 import java.net.URISyntaxException;
 import java.net.URL;

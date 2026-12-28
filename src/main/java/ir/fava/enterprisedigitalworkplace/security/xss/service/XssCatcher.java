@@ -2,7 +2,7 @@ package ir.fava.enterprisedigitalworkplace.security.xss.service;
 
 import org.springframework.stereotype.Component;
 
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 import java.util.LinkedList;
 import java.util.List;
 

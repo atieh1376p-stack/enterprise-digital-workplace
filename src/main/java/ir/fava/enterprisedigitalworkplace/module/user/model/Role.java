@@ -6,7 +6,7 @@ import lombok.Data;
 import lombok.experimental.Accessors;
 import org.hibernate.envers.Audited;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.List;
 
 @Entity

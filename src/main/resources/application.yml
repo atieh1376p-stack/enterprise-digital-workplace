@@ -26,7 +26,6 @@ spring:
         physical-strategy: "org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy"
     properties:
       hibernate:
-        dialect: "ir.fava.enterprisedigitalworkplace.config.DbmsPostgreDialect"
         enable_lazy_load_no_trans: true
         connection:
           characterEncoding: utf-8

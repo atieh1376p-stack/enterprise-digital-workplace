@@ -4,8 +4,8 @@ package ir.fava.enterprisedigitalworkplace.security.xss.filter;
 import ir.fava.enterprisedigitalworkplace.security.xss.http.wrappers.CaptureRequestWrapper;
 import ir.fava.enterprisedigitalworkplace.security.xss.service.RansackXss;
 
-import javax.servlet.*;
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.*;
+import jakarta.servlet.http.HttpServletRequest;
 import java.io.IOException;
 
 

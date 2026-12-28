@@ -3,7 +3,7 @@ package ir.fava.enterprisedigitalworkplace.jpa;
 import lombok.Data;
 import org.springframework.data.jpa.domain.Specification;
 
-import javax.persistence.criteria.*;
+import jakarta.persistence.criteria.*;
 import java.lang.reflect.Field;
 import java.time.Instant;
 import java.time.LocalDateTime;
