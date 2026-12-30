@@ -45,7 +45,7 @@ springdoc:
   cache:
     disabled: true
 security:
-  allowed-origins: "http://localhost:3001,http://localhost:3002"
+  allowed-origins: "http://localhost:5173,http://localhost:3001,http://localhost:3002"
   upload-file:
     valid-extension: doc,docx,jpg,jpeg,png,xls,xlsx,pdf,ppt,pptx,gif,gz,mp3,mpeg,rar,zip,mp4
   rate-limits:
