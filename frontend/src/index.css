@@ -1,0 +1,71 @@
+/* قلم متنی شبیه نازنین (در صورت وجود فایل محلی در public/fonts) */
+@font-face {
+  font-family: "NazninLike";
+  src: url("/fonts/BNaznin.woff2") format("woff2"),
+       url("/fonts/BNaznin.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* قلم اختصاصی اعداد خوش‌فرم و هم‌عرض */
+@font-face {
+  font-family: "NumClean";
+  src: url("/fonts/Vazirmatn-FD-SemiBold.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0030-0039, U+06F0-06F9, U+0660-0669, U+002C, U+066B, U+066C, U+002E;
+}
+
+:root {
+  --font-ui: "NumClean", "NazninLike", "Ossem", "Vazirmatn", "B Naznin", "Inter", Tahoma, sans-serif;
+}
+
+/* فونت‌های اصلی Talkie */
+*,
+*::before,
+*::after {
+  font-family: var(--font-ui);
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1, "ss01" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* ورودی‌ها و دکمه‌ها */
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-ui);
+}
+
+/* کلاس کمکی برای اعداد و آمار */
+.num-ui {
+  font-family: "Vazirmatn", "IRANSansX", Tahoma, sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "ss01" 1;
+  letter-spacing: 0;
+}
+
+/* کدها */
+code,
+pre {
+  font-family: Consolas, Monaco, monospace;
+}
